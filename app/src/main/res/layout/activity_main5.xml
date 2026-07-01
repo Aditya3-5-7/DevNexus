@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#0D0F1A">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#11142A"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Phase 5: Real-Time Deal Room"
+            android:textColor="#A78BFA"
+            android:textSize="18sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Secure message relay and session wipe"
+            android:textColor="#6B7280"
+            android:textSize="12sp"
+            android:paddingTop="2dp"/>
+
+        <!-- Room Status Bar -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingTop="10dp"
+            android:gravity="center_vertical">
+
+            <View
+                android:id="@+id/viewStatusDot"
+                android:layout_width="10dp"
+                android:layout_height="10dp"
+                android:background="@drawable/circle_green"
+                android:layout_marginEnd="8dp"/>
+
+            <TextView
+                android:id="@+id/tvRoomStatusLabel"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Room Active"
+                android:textColor="#34D399"
+                android:textSize="12sp"/>
+
+            <TextView
+                android:id="@+id/tvRoomId"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ID: —"
+                android:textColor="#4B5563"
+                android:textSize="11sp"
+                android:fontFamily="monospace"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Join Room Panel (shown when peer joins via incognito) -->
+    <LinearLayout
+        android:id="@+id/layoutJoinRoom"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#1A1D2E"
+        android:padding="16dp"
+        android:visibility="gone">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Step 2 — Join as Peer"
+            android:textColor="#E5E7EB"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:paddingBottom="8dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <EditText
+                android:id="@+id/etAccessKeyInput"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="Paste One-Time Access Key"
+                android:inputType="text"
+                android:backgroundTint="#3B3F5C"
+                android:textColor="#F9FAFB"
+                android:textColorHint="#6B7280"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:paddingTop="10dp"
+                android:paddingBottom="10dp"
+                android:layout_marginEnd="8dp"/>
+
+            <Button
+                android:id="@+id/btnJoinRoom"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Join"
+                android:backgroundTint="#4F46E5"
+                android:textColor="#FFFFFF"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Divider -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#1F2537"/>
+
+    <!-- Chat Message List -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerChat"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="12dp"
+        android:clipToPadding="false"
+        android:scrollbars="none"/>
+
+    <!-- Typing indicator -->
+    <TextView
+        android:id="@+id/tvTypingIndicator"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Peer is typing..."
+        android:textColor="#6B7280"
+        android:textSize="11sp"
+        android:paddingStart="16dp"
+        android:paddingBottom="4dp"
+        android:visibility="gone"/>
+
+    <!-- Message Input Bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="#11142A"
+        android:padding="10dp"
+        android:gravity="center_vertical">
+
+        <EditText
+            android:id="@+id/etMessageInput"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="Type a secure message..."
+            android:inputType="textMultiLine"
+            android:maxLines="4"
+            android:backgroundTint="#1F2537"
+            android:textColor="#F9FAFB"
+            android:textColorHint="#4B5563"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:paddingTop="10dp"
+            android:paddingBottom="10dp"/>
+
+        <Button
+            android:id="@+id/btnSendMessage"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:text="→"
+            android:textSize="18sp"
+            android:backgroundTint="#4F46E5"
+            android:textColor="#FFFFFF"
+            android:layout_marginStart="8dp"
+            android:padding="0dp"/>
+    </LinearLayout>
+
+    <!-- Divider -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#1F2537"/>
+
+    <!-- Step 4: Close & Wipe Session -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#11142A"
+        android:padding="16dp">
+
+        <Button
+            android:id="@+id/btnCloseWipeSession"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="Close &amp; Wipe Session"
+            android:backgroundTint="#7F1D1D"
+            android:textColor="#FCA5A5"
+            android:textSize="14sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/tvSha256Hash"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textColor="#4B5563"
+            android:textSize="10sp"
+            android:fontFamily="monospace"
+            android:paddingTop="8dp"
+            android:visibility="gone"/>
+    </LinearLayout>
+
+    <!-- Wipe Overlay (shown during data scrubbing) -->
+    <FrameLayout
+        android:id="@+id/layoutWipeOverlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#CC0D0F1A"
+        android:visibility="gone"
+        android:elevation="10dp">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="32dp">
+
+            <ProgressBar
+                android:id="@+id/progressWipe"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:indeterminateTint="#EF4444"/>
+
+            <TextView
+                android:id="@+id/tvWipeStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Scrubbing session data..."
+                android:textColor="#FCA5A5"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:paddingTop="16dp"/>
+
+            <TextView
+                android:id="@+id/tvWipeDetail"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Generating SHA-256 audit hash..."
+                android:textColor="#6B7280"
+                android:textSize="11sp"
+                android:fontFamily="monospace"
+                android:paddingTop="6dp"/>
+        </LinearLayout>
+    </FrameLayout>
+
+</LinearLayout>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">B2B</string>
+
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+
+    <string name="lorem_ipsum">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam in scelerisque sem. Mauris
+        volutpat, dolor id interdum ullamcorper, risus dolor egestas lectus, sit amet mattis purus
+        dui nec risus. Maecenas non sodales nisi, vel dictum dolor. Class aptent taciti sociosqu ad
+        litora torquent per conubia nostra, per inceptos himenaeos. Suspendisse blandit eleifend
+        diam, vel rutrum tellus vulputate quis. Aliquam eget libero aliquet, imperdiet nisl a,
+        ornare ex. Sed rhoncus est ut libero porta lobortis. Fusce in dictum tellus.
+    </string>
+
+    <string name="sign_in">Sign In</string>
+    <string name="create_account">Create Account</string>
+    <string name="full_name">Full Name</string>
+    <string name="email_address">Email Address</string>
+    <string name="password">Password</string>
+    <string name="forgot_password">Forgot password?</string>
+    <string name="keep_me_signed_in">Keep me signed in on this device</string>
+    <string name="create_secured_account">Create Secured Account</string>
+    <string name="sign_in_securely">Sign In Securely</string>
+
+    <string name="already_have_account">Already have an account? Sign In &#8594;</string>
+    <string name="dont_have_account">Don\'t have an account? Create Account &#8594;</string>
+    <string name="not_you">Not you?</string>
+    <string name="sign_in_with_biometrics">Sign In with Biometrics</string>
+    <string name="or_use">OR USE</string>
+
+    <string name="developer_registry">Developer Registry</string>
+    <string name="search_hint">Search by name, skill, or stack…</string>
+    <string name="vetted">vetted</string>
+    <string name="projects">projects</string>
+    <string name="open">Open</string>
+    <string name="busy">Busy</string>
+    <string name="away">Away</string>
+
+    <string name="ai_advisory_hub">AI Advisory Hub</string>
+    <string name="ai_subtitle">PHASE 2 · REQUIREMENT VETTING</string>
+    <string name="ai_live">AI Live</string>
+    <string name="requirement_brief">YOUR REQUIREMENT BRIEF</string>
+    <string name="describe_project">Describe your project</string>
+    <string name="select_skill_tags">SELECT SKILL TAGS</string>
+    <string name="submit_to_ai">Submit to AI Vetting Engine</string>
+    <string name="ai_analysis_complete">AI ANALYSIS COMPLETE</string>
+    <string name="project_roadmap">Project Roadmap</string>
+    <string name="cost_estimate">Cost Estimate</string>
+    <string name="risk_assessment">Risk Assessment</string>
+    <string name="ai_confidence_score">AI CONFIDENCE SCORE</string>
+    <string name="total_estimate">Total Estimate</string>
+    <string name="session">SESSION</string>
+    <string name="encrypted">Encrypted</string>
+    <string name="client">Client</string>
+    <string name="isolated">Isolated</string>
+    <string name="secure_channel">Secure channel active · Zero-knowledge auth</string>
+    <string name="audit_trail">SHA-256 audit trail · Role isolated workspace</string>
+    <string name="default_web_client_id">583245746652-nb6l2ngc0epk3oh29ul5spd6hgteqot1.apps.googleusercontent.com</string>
+
+    <string name="nav_auth">AUTH</string>
+    <string name="nav_ai_hub">AI HUB</string>
+    <string name="nav_registry">REGISTRY</string>
+    <string name="nav_deal_room">DEAL ROOM</string>
+
+    <string name="auth_section">Auth Section</string>
+    <string name="ai_hub_section">AI Hub Section</string>
+    <string name="registry_section">Registry Section</string>
+    <string name="deal_room_section">Deal Room Section</string>
+</resources>

@@ -1,0 +1,440 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0D0F1A"
+    android:paddingStart="8dp"
+    android:paddingEnd="8dp"
+    android:paddingTop="4dp"
+    android:paddingBottom="8dp"
+    android:scrollbars="none"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingBottom="16dp">
+
+        <!-- ── Header ─────────────────────────────────────────────────── -->
+        <TextView
+            android:id="@+id/tvPhaseTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Phase 4: Secure NDA &amp; Signature"
+            android:textColor="#A78BFA"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:paddingBottom="1dp"/>
+
+        <TextView
+            android:id="@+id/tvPhaseSubtitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Sign the mutual agreement contract"
+            android:textColor="#9CA3AF"
+            android:textSize="9sp"
+            android:paddingBottom="8dp"/>
+
+        <!-- ── STEP 1: NDA Parameters ─────────────────────────────────── -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Step 1 — Customize NDA"
+            android:textColor="#E5E7EB"
+            android:textSize="10sp"
+            android:textStyle="bold"
+            android:paddingBottom="2dp"/>
+
+        <EditText
+            android:id="@+id/etPartyOneName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="30dp"
+            android:hint="Party One (Client / Founder)"
+            android:inputType="textPersonName"
+            android:backgroundTint="#3B3F5C"
+            android:textColor="#F9FAFB"
+            android:textColorHint="#6B7280"
+            android:textSize="11sp"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:paddingTop="6dp"
+            android:paddingBottom="6dp"
+            android:layout_marginBottom="4dp"/>
+
+        <EditText
+            android:id="@+id/etPartyTwoName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="30dp"
+            android:hint="Party Two (Developer Name)"
+            android:inputType="textPersonName"
+            android:backgroundTint="#3B3F5C"
+            android:textColor="#F9FAFB"
+            android:textColorHint="#6B7280"
+            android:textSize="11sp"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:paddingTop="6dp"
+            android:paddingBottom="6dp"
+            android:layout_marginBottom="4dp"/>
+
+        <EditText
+            android:id="@+id/etNdaScope"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="50dp"
+            android:hint="NDA Scope / Project Description"
+            android:inputType="textMultiLine"
+            android:minLines="2"
+            android:gravity="top"
+            android:backgroundTint="#3B3F5C"
+            android:textColor="#F9FAFB"
+            android:textColorHint="#6B7280"
+            android:textSize="11sp"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:paddingTop="8dp"
+            android:paddingBottom="8dp"
+            android:layout_marginBottom="4dp"/>
+
+        <Spinner
+            android:id="@+id/spinnerNdaDuration"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="30dp"
+            android:backgroundTint="#3B3F5C"
+            android:layout_marginBottom="4dp"/>
+
+        <CheckBox
+            android:id="@+id/cbMutualNda"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Make this a Mutual NDA"
+            android:textColor="#D1D5DB"
+            android:textSize="10sp"
+            android:buttonTint="#A78BFA"
+            android:paddingVertical="4dp"
+            android:layout_marginBottom="6dp"/>
+
+        <!-- Divider -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0.5dp"
+            android:background="#1F2537"
+            android:layout_marginBottom="6dp"/>
+
+        <!-- ── STEP 2: One-Time Access Key ────────────────────────────── -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Step 2 — Access Key"
+            android:textColor="#E5E7EB"
+            android:textSize="10sp"
+            android:textStyle="bold"
+            android:paddingBottom="2dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="6dp">
+
+            <TextView
+                android:id="@+id/tvAccessKey"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:minHeight="28dp"
+                android:layout_weight="1"
+                android:text="—"
+                android:textColor="#A78BFA"
+                android:textSize="10sp"
+                android:fontFamily="monospace"
+                android:background="#1A1D2E"
+                android:paddingStart="8dp"
+                android:paddingEnd="8dp"
+                android:gravity="center_vertical"
+                android:ellipsize="end"
+                android:maxLines="1"/>
+
+            <Button
+                android:id="@+id/btnGenerateKey"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:minHeight="28dp"
+                android:text="Generate"
+                android:backgroundTint="#4F46E5"
+                android:textColor="#FFFFFF"
+                android:textSize="9sp"
+                android:paddingStart="10dp"
+                android:paddingEnd="10dp"
+                android:layout_marginStart="4dp"/>
+
+            <Button
+                android:id="@+id/btnCopyKey"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:minHeight="28dp"
+                android:text="Copy"
+                android:backgroundTint="#312E81"
+                android:textColor="#C4B5FD"
+                android:textSize="9sp"
+                android:paddingStart="10dp"
+                android:paddingEnd="10dp"
+                android:layout_marginStart="4dp"/>
+
+        </LinearLayout>
+
+        <!-- Divider -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0.5dp"
+            android:background="#1F2537"
+            android:layout_marginBottom="6dp"/>
+
+        <!-- ── STEP 3: Signature Canvas ───────────────────────────────── -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Step 3 — Digital Signature"
+            android:textColor="#E5E7EB"
+            android:textSize="10sp"
+            android:textStyle="bold"
+            android:paddingBottom="1dp"/>
+
+        <!-- Pen toolbar -->
+        <LinearLayout
+            android:id="@+id/layoutPenToolbar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="26dp"
+            android:orientation="horizontal"
+            android:background="#111827"
+            android:paddingStart="4dp"
+            android:paddingEnd="4dp"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="1dp">
+
+            <ImageView
+                android:id="@+id/ivPenIcon"
+                android:layout_width="14dp"
+                android:layout_height="14dp"
+                android:src="@drawable/ic_pen_cursor"
+                app:tint="@android:color/white"
+                android:layout_marginEnd="3dp"
+                android:contentDescription="Pen tool"/>
+
+            <TextView
+                android:id="@+id/tvPenLabel"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Pen Active"
+                android:textColor="#A78BFA"
+                android:textSize="9sp"
+                android:fontFamily="monospace"/>
+
+            <!-- Stroke: Thin -->
+            <TextView
+                android:id="@+id/btnStrokeThin"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:text="·"
+                android:gravity="center"
+                android:textColor="#C4B5FD"
+                android:textSize="12sp"
+                android:background="#1E2235"
+                android:layout_marginEnd="2dp"
+                android:paddingBottom="2dp"/>
+
+            <!-- Stroke: Medium -->
+            <TextView
+                android:id="@+id/btnStrokeMedium"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:text="•"
+                android:gravity="center"
+                android:textColor="#A78BFA"
+                android:textSize="12sp"
+                android:background="#2D2B55"
+                android:layout_marginEnd="2dp"/>
+
+            <!-- Stroke: Thick -->
+            <TextView
+                android:id="@+id/btnStrokeThick"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:text="●"
+                android:gravity="center"
+                android:textColor="#C4B5FD"
+                android:textSize="11sp"
+                android:background="#1E2235"/>
+
+        </LinearLayout>
+
+        <!-- Canvas wrapper -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:layout_marginBottom="1dp">
+
+            <!-- Drawing surface -->
+            <View
+                android:id="@+id/signatureCanvas"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="#111827"/>
+
+            <!-- Dashed border overlay -->
+            <View
+                android:id="@+id/signatureCanvasBorder"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/sig_border"
+                android:clickable="false"
+                android:focusable="false"/>
+
+            <!-- Pen cursor -->
+            <ImageView
+                android:id="@+id/ivPenCursor"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:src="@drawable/ic_pen_cursor"
+                app:tint="@android:color/white"
+                android:visibility="gone"
+                android:clickable="false"
+                android:focusable="false"
+                android:contentDescription="Pen cursor"/>
+
+            <!-- "Sign here" hint -->
+            <TextView
+                android:id="@+id/tvSignHereHint"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="✧ Sign here"
+                android:textColor="#2A2F45"
+                android:textSize="11sp"
+                android:fontFamily="monospace"
+                android:clickable="false"
+                android:focusable="false"/>
+
+        </FrameLayout>
+
+        <!-- Baseline -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0.5dp"
+            android:background="#4F46E5"
+            android:layout_marginBottom="4dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="6dp">
+
+            <Button
+                android:id="@+id/btnClearSignature"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:minHeight="28dp"
+                android:layout_weight="1"
+                android:text="✕ Clear"
+                android:backgroundTint="#374151"
+                android:textColor="#9CA3AF"
+                android:textSize="9sp"
+                android:layout_marginEnd="4dp"/>
+
+            <Button
+                android:id="@+id/btnSaveSignature"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:minHeight="28dp"
+                android:layout_weight="1"
+                android:text="✔ Save"
+                android:backgroundTint="#065F46"
+                android:textColor="#D1FAE5"
+                android:textSize="9sp"/>
+
+        </LinearLayout>
+
+        <!-- Divider -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0.5dp"
+            android:background="#1F2537"
+            android:layout_marginBottom="6dp"/>
+
+        <!-- ── STEP 4: Confirm & Activate ─────────────────────────────── -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Step 4 — Confirm &amp; Activate"
+            android:textColor="#E5E7EB"
+            android:textSize="10sp"
+            android:textStyle="bold"
+            android:paddingBottom="1dp"/>
+
+        <TextView
+            android:id="@+id/tvSignatureStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="⚠ Signature not captured"
+            android:textColor="#FBBF24"
+            android:textSize="10sp"
+            android:paddingBottom="4dp"/>
+
+        <Button
+            android:id="@+id/btnConfirmSignature"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="36dp"
+            android:text="Confirm &amp; Secure Signature"
+            android:backgroundTint="#4F46E5"
+            android:textColor="#FFFFFF"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:paddingTop="8dp"
+            android:paddingBottom="8dp"
+            android:layout_marginBottom="6dp"/>
+
+        <!-- Room activation status -->
+        <LinearLayout
+            android:id="@+id/layoutRoomStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="#0F172A"
+            android:padding="6dp"
+            android:visibility="gone"
+            android:layout_marginBottom="8dp">
+
+            <ProgressBar
+                android:id="@+id/progressRoomActivation"
+                android:layout_width="14dp"
+                android:layout_height="14dp"
+                android:indeterminateTint="#A78BFA"
+                android:layout_marginEnd="6dp"/>
+
+            <TextView
+                android:id="@+id/tvRoomActivationStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Activating secure deal room…"
+                android:textColor="#A78BFA"
+                android:textSize="10sp"/>
+
+        </LinearLayout>
+
+        <!-- Extra bottom padding to ensure buttons are visible -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="20dp"
+            android:visibility="invisible"/>
+
+    </LinearLayout>
+</ScrollView>

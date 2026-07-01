@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp"
+    android:height="32dp"
+    android:viewportWidth="32"
+    android:viewportHeight="32">
+
+    <!--  Pen barrel (main body — angled rectangle)  -->
+    <path
+        android:fillColor="#A78BFA"
+        android:pathData="
+            M6,24
+            L10,8
+            L22,8
+            L26,10
+            L14,28
+            Z"/>
+
+    <!--  Pen tip triangle (nib pointing bottom-left)  -->
+    <path
+        android:fillColor="#7C3AED"
+        android:pathData="
+            M6,24
+            L14,28
+            L10,30
+            Z"/>
+
+    <!--  Ink dot at very tip  -->
+    <path
+        android:fillColor="#4F46E5"
+        android:pathData="
+            M8.5,27
+            A1.5,1.5 0 1,1 8.5,26.99
+            Z"/>
+
+    <!--  Pen cap band  -->
+    <path
+        android:fillColor="#6D28D9"
+        android:pathData="
+            M9,10
+            L21,9
+            L22,8
+            L10,8
+            Z"/>
+
+    <!--  Highlight streak on barrel (gives 3-D feel)  -->
+    <path
+        android:fillColor="#EDE9FE"
+        android:fillAlpha="0.35"
+        android:pathData="
+            M12,9
+            L10,20
+            L11.5,20.5
+            L13.5,9.5
+            Z"/>
+
+</vector>

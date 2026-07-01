@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "583245746652",
+    "project_id": "devnexus-ce879",
+    "storage_bucket": "devnexus-ce879.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:583245746652:android:cb28cdc577cc2c32ccff19",
+        "android_client_info": {
+          "package_name": "com.example.b2b"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDOEZ2caQMusGX40o-t-HLiIiOul7UomM8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

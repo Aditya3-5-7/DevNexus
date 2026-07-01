@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!--  Outer dashed border  -->
+    <item>
+        <shape android:shape="rectangle">
+            <stroke
+                android:width="1.5dp"
+                android:color="#4F46E5"
+                android:dashWidth="6dp"
+                android:dashGap="4dp"/>
+            <solid android:color="@android:color/transparent"/>
+            <corners android:radius="6dp"/>
+        </shape>
+    </item>
+
+    <!--  Subtle inner glow rim (solid, very low alpha)  -->
+    <item
+        android:left="1dp"
+        android:top="1dp"
+        android:right="1dp"
+        android:bottom="1dp">
+        <shape android:shape="rectangle">
+            <stroke
+                android:width="1dp"
+                android:color="#A78BFA"
+                android:dashWidth="0dp"
+                android:dashGap="0dp"/>
+            <solid android:color="@android:color/transparent"/>
+            <corners android:radius="5dp"/>
+        </shape>
+    </item>
+
+</layer-list>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#0A0F1E</color>
+    <color name="surface">#111827</color>
+    <color name="card">#151E30</color>
+    <color name="border">#1E2D47</color>
+
+    <color name="blue">#1E6BFF</color>
+    <color name="amber">#FFB400</color>
+    <color name="danger">#FF4D6A</color>
+    <color name="green">#22C55E</color>
+    <color name="purple">#A855F7</color>
+
+    <color name="text_primary">#F0F4FF</color>
+    <color name="text_secondary">#8A9BBE</color>
+    <color name="muted">#8A9BBE</color>
+    <color name="btn_text">#FFFFFF</color>
+
+    <color name="blue_transparent">#1E1E6BFF</color>
+    <color name="purple_transparent">#1EA855F7</color>
+    <color name="green_transparent">#1E22C55E</color>
+    <color name="amber_transparent">#1EFFB400</color>
+</resources>
